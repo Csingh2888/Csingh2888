@@ -1,3 +1,15 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=220&section=header&text=Chetana%20Singh&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Business%20Analyst&descSize=22&descAlignY=55)
+
+<h3 align="center">
+Business Analytics | Telecom Expense Management | Cost Optimization | GenAI
+</h3>
+
+<p align="center">
+Transforming Data into Actionable Business Insights
+</p>
+
+---
+
 # 💫 About Me:
 👩‍💻 Business Analyst with 8+ years of experience in Telecom Expense Management, Financial Analysis, Billing Auditing and Cost Optimization.<br><br>📊 Experienced in enterprise account management, data analysis, MIS reporting and process automation.<br><br>🌱 Currently enhancing my skills in SQL, Power BI, Generative AI and workflow automation.<br><br>🚀 Passionate about transforming complex data into actionable business insights.<br><br>🤖 Exploring AI-powered business solutions using n8n and Generative AI.<br><br>🤝 Open to opportunities in Business Analytics, Data Analytics, Telecom Expense Management and Financial Analysis.
 
