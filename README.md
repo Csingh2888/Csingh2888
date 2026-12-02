@@ -9,7 +9,6 @@ Transforming Data into Actionable Business Insights
 </p>
 
 ---
-
 # 💫 About Me:
 👩‍💻 Business Analyst with 8+ years of experience in Telecom Expense Management, Financial Analysis, Billing Auditing and Cost Optimization.<br><br>📊 Experienced in enterprise account management, data analysis, MIS reporting and process automation.<br><br>🌱 Currently enhancing my skills in SQL, Power BI, Generative AI and workflow automation.<br><br>🚀 Passionate about transforming complex data into actionable business insights.<br><br>🤖 Exploring AI-powered business solutions using n8n and Generative AI.<br><br>🤝 Open to opportunities in Business Analytics, Data Analytics, Telecom Expense Management and Financial Analysis.
 
