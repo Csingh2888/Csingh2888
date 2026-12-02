@@ -13,9 +13,29 @@ Transforming Data into Actionable Business Insights
 # 💫 About Me:
 👩‍💻 Business Analyst with 8+ years of experience in Telecom Expense Management, Financial Analysis, Billing Auditing and Cost Optimization.<br><br>📊 Experienced in enterprise account management, data analysis, MIS reporting and process automation.<br><br>🌱 Currently enhancing my skills in SQL, Power BI, Generative AI and workflow automation.<br><br>🚀 Passionate about transforming complex data into actionable business insights.<br><br>🤖 Exploring AI-powered business solutions using n8n and Generative AI.<br><br>🤝 Open to opportunities in Business Analytics, Data Analytics, Telecom Expense Management and Financial Analysis.
 
+---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/chetana-singh-520b1058) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chetanasingh16@gmail.com) 
+## 🏆 Career Highlights & Achievements
+
+- 💼 **8+ Years of Professional Experience** in Telecom Expense Management, Financial Analysis and Business Analytics.
+
+- 🌐 **Managed 8 Enterprise Accounts**, delivering billing analysis, cost optimization and actionable business recommendations.
+
+- 🏅 **Employee of the Year – Vodafone NHQ:** Recognized within nine months for streamlining data flow and delivering high-accuracy business insights.
+
+- 🏅 **Quarterly Excellence Recognition – Sakon:** Recognized for identifying telecom cost-saving opportunities and delivering measurable business value.
+
+- ⚙️ **Process Automation:** Improved reporting efficiency through Advanced Excel, VBA and Macros.
+
+- 🤖 **GenAI Hackathon – Journey360:** Contributed to employee lifecycle automation, career growth, offboarding and integrated reporting workflows using n8n.
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetana-singh-520b1058)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chetanasingh16@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Csingh2888)
 
 # 💻 Tech Stack:
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
