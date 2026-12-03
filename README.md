@@ -86,7 +86,49 @@ Transforming Data into Actionable Business Insights
 
 ## 🚀 Featured Projects
 
-### 01. 🤖 Journey360 | Employee Lifecycle Workflows & HR Insights
+### 01. 📱 Telecom Expense Intelligence | Cost Optimization & Billing Analytics
+
+![Status](https://img.shields.io/badge/Status-Completed-2E8B57?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Telecom_Expense_Management-0891B2?style=flat-square)
+
+An end-to-end Telecom Expense Management case study combining my professional domain expertise with SQL, Power BI, Excel and DAX.
+
+**Project Highlights:**
+
+| KPI | Results |
+|---|---:|
+| Billing Records | 5,040 |
+| Unique Telecom Lines | 1,680 |
+| Total Telecom Charges | 926.83K |
+| Total Overages | 129.70K |
+| Overage Percentage | 14% |
+| Interactive Dashboards | 3 |
+
+**Key Analysis Areas:**
+
+- Telecom spending and monthly expense trends
+- Billing audit and high-cost line identification
+- Domestic and international overage analysis
+- Usage analysis and plan optimization
+- Actionable cost optimization recommendations
+
+**Dashboard Preview:**
+
+[![Telecom Dashboard](https://raw.githubusercontent.com/Csingh2888/Telecom-Expense-Cost-Optimization-Analysis/main/Dashboard_Screenshots/Dashboard_1_Overview.png)](https://github.com/Csingh2888/Telecom-Expense-Cost-Optimization-Analysis)
+
+**Tools:** Excel | MySQL | SQL | Power BI | DAX
+
+<p align="center">
+  <a href="https://github.com/Csingh2888/Telecom-Expense-Cost-Optimization-Analysis">
+    <img src="https://img.shields.io/badge/Explore_Complete_Project-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+*Portfolio case study using simulated telecom billing data. No actual client savings are claimed.*
+
+---
+
+### 02. 🤖 Journey360 | Employee Lifecycle Workflows & HR Insights
 
 **GenAI Hackathon Project | Team Synova**
 
@@ -156,7 +198,7 @@ The solution covers seven employee lifecycle stages, from recruitment to offboar
 
 ---
 
-### 02. 📧 AI-Powered Stakeholder Update Drafter
+### 03. 📧 AI-Powered Stakeholder Update Drafter
 
 ![Status](https://img.shields.io/badge/Status-Workflow_Implemented-2E8B57?style=flat-square)
 ![Documentation](https://img.shields.io/badge/GitHub_Documentation-Upcoming-orange?style=flat-square)
@@ -259,7 +301,7 @@ flowchart LR
 |---|---|---|
 | [Journey360](https://github.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation) | HR Analytics, GenAI and Workflow Automation | 🟢 Prototype Completed |
 | AI-Powered Stakeholder Update Drafter | Jira, AI Reporting and Human Approval | 🟢 Workflow Implemented |
-| Telecom Expense Management Analytics | Invoice Auditing, Usage Analysis and Cost Optimization | 🟡 Planned |
+| [Telecom Expense Intelligence](https://github.com/Csingh2888/Telecom-Expense-Cost-Optimization-Analysis) | Telecom Billing, Cost Optimization, SQL and Power BI | 🟢 Completed |
 | Business Intelligence Dashboards | KPI Monitoring, Power BI and DAX | 🟡 Planned |
 | SQL Business Case Studies | Data Extraction, Joins and Business Insights | 🟡 Planned |
 | Excel & VBA Automation | Reporting Automation and Data Processing | 🟡 Planned |
