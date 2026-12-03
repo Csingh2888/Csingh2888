@@ -16,6 +16,18 @@ Transforming Data into Actionable Business Insights
   <img src="https://img.shields.io/badge/Open_to_Work-Yes-2E8B57?style=for-the-badge"/>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/chetana-singh-520b1058">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Csingh2888/Business-Analyst-portfolio">
+    <img src="https://img.shields.io/badge/My_Portfolio-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation">
+    <img src="https://img.shields.io/badge/Featured_Project-Journey360-794BC4?style=for-the-badge"/>
+  </a>
+</p>
+
 ---
 
 ## 💫 About Me
@@ -26,11 +38,15 @@ Transforming Data into Actionable Business Insights
 
 💡 Skilled at identifying billing discrepancies, validating contractual rates, analyzing usage patterns and recommending cost-saving opportunities.
 
-🌱 Currently enhancing my skills in SQL, Power BI, Generative AI and workflow automation.
+🤖 Hands-on project experience in AI-powered workflow automation, integrated reporting and business process optimization using n8n and Generative AI.
+
+🌱 Currently enhancing my skills in SQL, Power BI, Data Modeling and Business Intelligence.
 
 🚀 Passionate about combining business domain expertise with modern analytics and AI-powered solutions to drive operational efficiency and informed decision-making.
 
 🤝 Open to opportunities in Business Analytics, Data Analytics, Telecom Expense Management, Financial Analysis and Cost Optimization.
+
+📍 Bangalore, India
 
 ---
 
@@ -48,7 +64,7 @@ Transforming Data into Actionable Business Insights
 
 - 👥 **Stakeholder Management:** Collaborated with enterprise clients, cross-functional teams and junior analysts to support accurate reporting and effective business decisions.
 
-- 🤖 **GenAI Hackathon – Journey360:** Contributed to employee lifecycle automation, career growth, offboarding and integrated reporting workflows using n8n.
+- 🤖 **GenAI Hackathon – Journey360:** Developed career growth and offboarding workflows, integrated six workflow modules and contributed to consolidated reporting and dashboard development.
 
 ---
 
@@ -62,8 +78,129 @@ Transforming Data into Actionable Business Insights
 | 📋 Contract Validation | Contractual Rate Verification, Billing Compliance and Discrepancy Identification |
 | 📊 Business Analytics | MIS Reporting, KPI Analysis, Dashboard Development and Business Insights |
 | ⚙️ Process Automation | Advanced Excel, VBA, Macros and Workflow Automation |
+| 🔍 Business Process Analysis | Business Rules, Process Mapping, Data Validation and Reporting Requirements |
 | 🤝 Stakeholder Management | Client Communication, Dispute Management, Cross-functional Collaboration and Reporting |
 | 🤖 AI & Automation | Generative AI, AI-powered Reporting and n8n Workflow Development |
+
+---
+
+## 🚀 Featured Projects
+
+### 01. 🤖 Journey360 | Employee Lifecycle Workflows & HR Insights
+
+**GenAI Hackathon Project | Team Synova**
+
+![Status](https://img.shields.io/badge/Status-Hackathon_Prototype_Completed-2E8B57?style=flat-square)
+![Category](https://img.shields.io/badge/Category-HR_Analytics-0891B2?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square)
+
+Journey360 is an integrated employee lifecycle automation prototype designed to connect HR workflows, identify pending activities and consolidate employee-level findings for HR and manager review.
+
+The solution covers seven employee lifecycle stages, from recruitment to offboarding.
+
+#### My Individual Contributions
+
+- **Career Growth Workflow:** Identification of mentorship requirements, pending career development discussions and succession-planning follow-ups.
+
+- **Exit–Thrive Workflow:** Monitoring knowledge transfer, asset returns, access revocation, settlement activities and pending offboarding cases.
+
+- **Combined Hero Workflow:** Integration of six workflow modules using a common Run ID, standardized report date and employee ID mapping.
+
+- **Consolidated Reporting:** Structured employee-level findings through email reporting and Google Sheets Output Master Sheet.
+
+- **Database Integration:** Supabase storage for consolidated reporting data.
+
+- **HR Dashboard:** Lovable dashboard interface for employee lifecycle visibility and workflow insights.
+
+#### Project Preview
+
+[![Journey360 Dashboard](https://raw.githubusercontent.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation/main/screenshots/journey360-dashboard.png)](https://github.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation)
+
+#### Business Value
+
+- Centralized employee lifecycle visibility
+- Improved tracking of pending and overdue activities
+- Consistent and structured HR reporting
+- Reduced dependency on manual tracking
+- AI-assisted decision support with human oversight
+
+*These are intended benefits of the hackathon prototype, not measured production outcomes.*
+
+**Tools & Technologies**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-FF4785?style=flat-square)
+![GenAI](https://img.shields.io/badge/Generative_AI-794BC4?style=flat-square)
+
+<p align="center">
+  <a href="https://github.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation">
+    <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://lovable.dev/preview/5TqpUmPABhtbcsymdXymkf9v157dIQiG">
+    <img src="https://img.shields.io/badge/Live_Dashboard_Preview-FF4785?style=for-the-badge"/>
+  </a>
+  <a href="https://drive.google.com/drive/folders/1GxORLPGFlKiVnKq8GZnkY5HmB0ycd3Z0">
+    <img src="https://img.shields.io/badge/View_Workflows-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  </a>
+  <a href="https://docs.google.com/spreadsheets/d/1L6Q-QWCFhgtn_BgKGSOecCiXQlM1ZEe7oc40Z4fBKTg/edit?gid=1178429376#gid=1178429376">
+    <img src="https://img.shields.io/badge/View_Report-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+  </a>
+</p>
+
+> AI recommends. HR and managers decide.
+
+*Developed collaboratively by Team Synova. The linked repository documents my individual contributions and acknowledges all team members.*
+
+---
+
+### 02. 📧 AI-Powered Stakeholder Update Drafter
+
+![Status](https://img.shields.io/badge/Status-Workflow_Implemented-2E8B57?style=flat-square)
+![Documentation](https://img.shields.io/badge/GitHub_Documentation-Upcoming-orange?style=flat-square)
+
+An automated stakeholder communication workflow that converts relevant Jira updates into structured AI-generated email drafts with human approval.
+
+#### Key Features
+
+- Jira data extraction and filtering
+- Business rule-based data processing
+- AI-generated stakeholder updates using Google Gemini
+- Automated Gmail draft creation
+- Slack approval and rejection mechanism
+- Email delivery after approval
+
+#### Workflow Architecture
+
+```mermaid
+flowchart LR
+    A[Jira] --> B[Data Filtering]
+    B --> C[Google Gemini]
+    C --> D[Gmail Draft]
+    D --> E[Slack Approval]
+    E --> F{Approved}
+    F -->|Yes| G[Send Email]
+    F -->|No| H[Stop Sending]
+```
+
+#### Business Value
+
+- Reduces repetitive stakeholder reporting effort
+- Supports consistent business communication
+- Maintains human approval before email delivery
+- Connects multiple business applications into one workflow
+
+**Tools & Technologies**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square)
+![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-611F69?style=flat-square&logo=slack&logoColor=white)
+
+*Detailed GitHub project documentation will be added soon.*
 
 ---
 
@@ -76,12 +213,14 @@ Transforming Data into Actionable Business Insights
 ![Power Query](https://img.shields.io/badge/Power_Query-107C41?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
 
-### ⚙️ Programming & Automation
+### ⚙️ Programming & Workflow Automation
 
 ![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge)
 ![Macros](https://img.shields.io/badge/Macros-107C41?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🤖 Generative AI & AI Tools
 
@@ -89,6 +228,11 @@ Transforming Data into Actionable Business Insights
 ![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![GenAI](https://img.shields.io/badge/Generative_AI-794BC4?style=for-the-badge)
+
+### 🗄️ Database & AI Application Development
+
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-FF4785?style=for-the-badge)
 
 ### 🛠️ Business & Collaboration Tools
 
@@ -99,58 +243,26 @@ Transforming Data into Actionable Business Insights
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
-**Professional Experience:** Advanced Excel, VBA, Macros, MIS Reporting and Jira.
+### Skill Application
 
-**Currently Developing:** SQL, Power BI, Generative AI and Workflow Automation.
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 Journey360 | Employee Lifecycle Workflows & HR Insights
-
-**GenAI Hackathon Project | Team Synova**
-
-An integrated employee lifecycle automation solution designed to support HR operations and improve visibility across employee lifecycle stages.
-
-**My Contributions:**
-
-- Career Growth Workflow
-- Exit–Thrive and Offboarding Workflow
-- Combined Hero Workflow integrating six workflow modules
-- Consolidated reporting and employee-level insights
-- Identification of pending and overdue activities
-
-**Tools:** n8n | Google Sheets | Generative AI | Workflow Automation
+| Experience Category | Skills |
+|---|---|
+| Professional Experience | Advanced Excel, VBA, Macros, MIS Reporting, Jira, Telecom Expense Management |
+| Hands-on Project Experience | n8n, Generative AI, Google Sheets, Supabase, Lovable and JavaScript-based Workflow Processing |
+| Currently Developing | SQL, MySQL, Power BI, DAX, Power Query and Data Modeling |
 
 ---
 
-### 📧 AI-Powered Stakeholder Update Drafter
+## 📂 Project Portfolio
 
-An automated stakeholder communication workflow that converts relevant Jira updates into structured AI-generated email drafts with human approval.
-
-**Key Features:**
-
-- Jira data extraction and filtering
-- AI-generated stakeholder updates
-- Automated Gmail draft creation
-- Slack approval and rejection mechanism
-- Email delivery after approval
-
-**Tools:** n8n | Jira | Google Gemini | Gmail | Slack
-
----
-
-## 📂 Analytics Portfolio Roadmap
-
-The following projects are planned or being developed for my analytics portfolio.
-
-| Project | Focus Area | Tools |
+| Project | Focus Area | Status |
 |---|---|---|
-| 📱 Telecom Expense Management Analytics | Invoice Auditing, Usage Analysis and Cost Optimization | Excel, SQL, Power BI |
-| 📊 Business Intelligence Dashboards | KPI Monitoring and Interactive Reporting | Power BI, DAX, Power Query |
-| 🗃️ SQL Business Case Studies | Data Extraction, Joins, Aggregation and Business Insights | SQL, MySQL |
-| ⚙️ Excel & VBA Automation | Reporting Automation and Data Processing | Excel, VBA, Macros |
+| [Journey360](https://github.com/Csingh2888/Synova-Journey360-Employee-Lifecycle-Automation) | HR Analytics, GenAI and Workflow Automation | 🟢 Prototype Completed |
+| AI-Powered Stakeholder Update Drafter | Jira, AI Reporting and Human Approval | 🟢 Workflow Implemented |
+| Telecom Expense Management Analytics | Invoice Auditing, Usage Analysis and Cost Optimization | 🟡 Planned |
+| Business Intelligence Dashboards | KPI Monitoring, Power BI and DAX | 🟡 Planned |
+| SQL Business Case Studies | Data Extraction, Joins and Business Insights | 🟡 Planned |
+| Excel & VBA Automation | Reporting Automation and Data Processing | 🟡 Planned |
 
 <p align="center">
   <a href="https://github.com/Csingh2888/Business-Analyst-portfolio">
@@ -168,6 +280,7 @@ The following projects are planned or being developed for my analytics portfolio
 - AI-powered Business Process Automation
 - Generative AI for Business Productivity
 - n8n Workflow Integration
+- Database Integration and AI-powered Applications
 
 ---
 
